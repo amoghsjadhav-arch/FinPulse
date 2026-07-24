@@ -7,6 +7,7 @@ FinPulse is a real-time stock market dashboard built using **FastAPI**, **Stream
 ## 🌐 Live Demo
 
 **Frontend:** https://finpulse-hjewkfq6yegwfhmhczmxgv.streamlit.app
+
 **Backend API:** https://finpulse-api-bb16.onrender.com
 
 **API Documentation:** https://finpulse-api-bb16.onrender.com/docs
